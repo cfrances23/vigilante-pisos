@@ -5,13 +5,15 @@ import { extractListings, type ExtractedListing } from "./ai/extract.js";
 import { mergeExtracted, type MergeResult } from "./core/merge.js";
 import { fetchNewEmails } from "./email/gmail.js";
 import { htmlToText, parseRawEmail } from "./email/toText.js";
+import { extractByRules } from "./rules/extract.js";
 import { loadCriteria, loadState, loadStore, saveState, saveStore } from "./store.js";
 import type { RawEmail, State } from "./types.js";
 
 /**
  * Uso:
- *   npm run ingest                      -> lee Gmail (necesita GMAIL_USER, GMAIL_APP_PASSWORD, ANTHROPIC_API_KEY)
- *   npm run ingest:file -- correo.eml   -> procesa correos guardados (.eml, .html o .txt) con Claude
+ *   npm run ingest                      -> lee Gmail (necesita GMAIL_USER y GMAIL_APP_PASSWORD)
+ *   npm run ingest:file -- correo.eml   -> procesa correos guardados (.eml, .html o .txt)
+ * Sin ANTHROPIC_API_KEY extrae con reglas (gratis); con ella, usa Claude.
  *   npm run demo                        -> carga pisos de ejemplo sin Gmail ni Claude
  */
 async function main() {
@@ -40,16 +42,17 @@ async function main() {
     } else {
       const user = requireEnv("GMAIL_USER");
       const pass = requireEnv("GMAIL_APP_PASSWORD").replace(/\s+/g, "");
-      requireEnv("ANTHROPIC_API_KEY");
       const fetched = await fetchNewEmails(await loadState(), { user, pass });
       emails = fetched.emails;
       // El estado se guarda al final, solo si todo ha ido bien, para no perder correos.
       newState = fetched.state;
     }
-    console.log(`${emails.length} correo(s) de portales por procesar`);
+    // Gratis por defecto (reglas). Con ANTHROPIC_API_KEY, usa Claude.
+    const useAI = Boolean(process.env.ANTHROPIC_API_KEY);
+    console.log(`${emails.length} correo(s) de portales por procesar · modo: ${useAI ? "IA (Claude)" : "reglas (gratis)"}`);
     for (const email of emails) {
       console.log(`- ${email.subject}`);
-      const items = await extractListings(email, criteria);
+      const items = useAI ? await extractListings(email, criteria) : extractByRules(email, criteria);
       console.log(`  ${items.length} piso(s)`);
       add(mergeExtracted(store, items, criteria, now));
     }

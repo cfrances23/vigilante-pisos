@@ -8,6 +8,12 @@ export function htmlToText(html: string): string {
     wordwrap: false,
     selectors: [
       { selector: "img", format: "skip" },
+      // Los correos de los portales se maquetan con tablas: cada celda en su propia línea.
+      { selector: "table", format: "block" },
+      { selector: "tbody", format: "block" },
+      { selector: "tr", format: "block" },
+      { selector: "td", format: "block" },
+      { selector: "th", format: "block" },
       { selector: "a", options: { linkBrackets: ["[", "]"], hideLinkHrefIfSameAsText: true } },
     ],
   })
