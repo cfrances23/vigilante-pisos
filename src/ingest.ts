@@ -51,9 +51,9 @@ async function main() {
     const useAI = Boolean(process.env.ANTHROPIC_API_KEY);
     console.log(`${emails.length} correo(s) de portales por procesar · modo: ${useAI ? "IA (Claude)" : "reglas (gratis)"}`);
     for (const email of emails) {
-      console.log(`- ${email.subject}`);
       const items = useAI ? await extractListings(email, criteria) : extractByRules(email, criteria);
-      console.log(`  ${items.length} piso(s)`);
+      // Sin asunto ni remitente: los registros de un repo público los puede ver cualquiera.
+      console.log(`- correo: ${items.length} piso(s)`);
       add(mergeExtracted(store, items, criteria, now));
     }
   }

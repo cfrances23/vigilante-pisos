@@ -77,11 +77,11 @@ export async function extractListings(email: RawEmail, criteria: Criteria): Prom
   });
 
   if (response.stop_reason === "refusal") {
-    console.warn(`  ! Claude rechazó el correo "${email.subject}"`);
+    console.warn("  ! Claude rechazó un correo");
     return [];
   }
   if (response.stop_reason === "max_tokens" || !response.parsed_output) {
-    console.warn(`  ! Respuesta incompleta para "${email.subject}" (${response.stop_reason})`);
+    console.warn(`  ! Respuesta incompleta para un correo (${response.stop_reason})`);
     return [];
   }
   return response.parsed_output.listings;
