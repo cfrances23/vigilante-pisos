@@ -1,0 +1,112 @@
+[
+  {
+    "date": "2026-12-10T09:00:00.000Z",
+    "listings": [
+      {
+        "url": "https://www.idealista.com/inmueble/90000001/",
+        "portal": "idealista", "event": "nuevo",
+        "title": "Piso en calle de ejemplo, Ensanche de Vallecas",
+        "zone": "Ensanche de Vallecas", "address": "Calle Ejemplo 1",
+        "price": 349000, "previousPrice": null, "m2": 92, "rooms": 3, "baths": 2, "floor": "4ª",
+        "hasPool": true, "hasLift": true, "hasParking": true, "newBuild": false,
+        "summary": "3 dormitorios con terraza y garaje en urbanización con piscina.",
+        "score": 8, "pros": ["3 habitaciones", "Garaje y trastero", "Piscina comunitaria"], "cons": ["Orientación norte"], "flags": []
+      },
+      {
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/madrid-capital/piscina/90000002/d",
+        "portal": "fotocasa", "event": "nuevo",
+        "title": "Piso de 3 dormitorios en Valdecarros",
+        "zone": "Valdecarros", "address": null,
+        "price": 395000, "previousPrice": null, "m2": 104, "rooms": 3, "baths": 2, "floor": "2ª",
+        "hasPool": true, "hasLift": true, "hasParking": true, "newBuild": true,
+        "summary": "Obra nueva con piscina, entrega en 2027.",
+        "score": 7, "pros": ["Obra nueva", "104 m²"], "cons": ["Entrega en 2027", "Precio alto para la zona"], "flags": []
+      },
+      {
+        "url": "https://www.idealista.com/inmueble/90000003/",
+        "portal": "idealista", "event": "nuevo",
+        "title": "Piso en Santa Eugenia",
+        "zone": "Santa Eugenia", "address": null,
+        "price": 259000, "previousPrice": null, "m2": 85, "rooms": 3, "baths": 1, "floor": "Bajo",
+        "hasPool": null, "hasLift": false, "hasParking": null, "newBuild": false,
+        "summary": "Bajo exterior a reformar, cerca de Cercanías.",
+        "score": 5, "pros": ["Precio por m² bajo", "Cerca de Cercanías"], "cons": ["Sin ascensor", "A reformar"], "flags": []
+      },
+      {
+        "url": "https://www.idealista.com/inmueble/90000004/",
+        "portal": "idealista", "event": "nuevo",
+        "title": "Ático en El Cañaveral",
+        "zone": "El Cañaveral", "address": null,
+        "price": 310000, "previousPrice": null, "m2": 72, "rooms": 2, "baths": 2, "floor": "Ático",
+        "hasPool": true, "hasLift": true, "hasParking": true, "newBuild": true,
+        "summary": "Ático con terraza de 30 m², pero solo 72 m² interiores.",
+        "score": 4, "pros": ["Terraza grande"], "cons": ["Menos de 80 m²"], "flags": []
+      },
+      {
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/madrid-capital/piscina/90000005/d",
+        "portal": "fotocasa", "event": "nuevo",
+        "title": "Piso en Los Ahijones - nuda propiedad",
+        "zone": "Los Ahijones", "address": null,
+        "price": 189000, "previousPrice": null, "m2": 95, "rooms": 3, "baths": 2, "floor": "1ª",
+        "hasPool": true, "hasLift": true, "hasParking": false, "newBuild": true,
+        "summary": "Venta en nuda propiedad con usufructuario.",
+        "score": 1, "pros": ["Precio"], "cons": ["No se puede vivir en él"], "flags": ["Nuda propiedad"]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20T09:00:00.000Z",
+    "listings": [
+      {
+        "url": "https://www.idealista.com/inmueble/90000001/",
+        "portal": "idealista", "event": "bajada",
+        "title": "Piso en calle de ejemplo, Ensanche de Vallecas",
+        "zone": "Ensanche de Vallecas", "address": null,
+        "price": 335000, "previousPrice": 349000, "m2": 92, "rooms": 3, "baths": 2, "floor": "4ª",
+        "hasPool": true, "hasLift": true, "hasParking": true, "newBuild": false,
+        "summary": "3 dormitorios con terraza y garaje en urbanización con piscina.",
+        "score": 9, "pros": ["Ha bajado 14.000 €", "3 habitaciones", "Piscina comunitaria"], "cons": ["Orientación norte"], "flags": []
+      },
+      {
+        "url": "https://www.habitaclia.com/comprar-piso-ensanche_de_vallecas-madrid-i90000006",
+        "portal": "habitaclia", "event": "nuevo",
+        "title": "Piso con piscina en Ensanche de Vallecas",
+        "zone": "Ensanche de Vallecas", "address": null,
+        "price": 338000, "previousPrice": null, "m2": 91, "rooms": 3, "baths": 2, "floor": "4ª",
+        "hasPool": true, "hasLift": true, "hasParking": true, "newBuild": false,
+        "summary": "Mismo piso que en Idealista, publicado por otra agencia.",
+        "score": 8, "pros": ["3 habitaciones", "Piscina"], "cons": [], "flags": []
+      },
+      {
+        "url": "https://www.idealista.com/inmueble/90000007/",
+        "portal": "idealista", "event": "nuevo",
+        "title": "Piso en Los Berrocales",
+        "zone": "Los Berrocales", "address": null,
+        "price": 365000, "previousPrice": null, "m2": 88, "rooms": 2, "baths": 2, "floor": "6ª",
+        "hasPool": true, "hasLift": true, "hasParking": true, "newBuild": true,
+        "summary": "Obra nueva, 2 dormitorios, urbanización con piscina y gimnasio.",
+        "score": 6, "pros": ["Obra nueva", "Piscina y gimnasio"], "cons": ["Solo 2 habitaciones", "Zona aún en desarrollo"], "flags": []
+      },
+      {
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/madrid-capital/piscina/90000002/d",
+        "portal": "fotocasa", "event": "bajada",
+        "title": "Piso de 3 dormitorios en Valdecarros",
+        "zone": "Valdecarros", "address": null,
+        "price": 382000, "previousPrice": 395000, "m2": 104, "rooms": 3, "baths": 2, "floor": "2ª",
+        "hasPool": true, "hasLift": true, "hasParking": true, "newBuild": true,
+        "summary": "Obra nueva con piscina, entrega en 2027.",
+        "score": 7, "pros": ["Obra nueva", "104 m²", "Ha bajado 13.000 €"], "cons": ["Entrega en 2027"], "flags": []
+      },
+      {
+        "url": "https://www.idealista.com/inmueble/90000008/",
+        "portal": "idealista", "event": "nuevo",
+        "title": "Piso en Moratalaz",
+        "zone": "Moratalaz", "address": null,
+        "price": 299000, "previousPrice": null, "m2": 90, "rooms": 3, "baths": 2, "floor": "3ª",
+        "hasPool": true, "hasLift": true, "hasParking": false, "newBuild": false,
+        "summary": "Fuera de las zonas buscadas.",
+        "score": 3, "pros": ["Precio"], "cons": ["Fuera de tus zonas"], "flags": []
+      }
+    ]
+  }
+]

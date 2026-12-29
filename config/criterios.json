@@ -1,0 +1,17 @@
+{
+  "zonas": [
+    { "nombre": "Santa Eugenia", "alias": ["santa eugenia"] },
+    { "nombre": "Ensanche de Vallecas", "alias": ["ensanche de vallecas", "ensanche vallecas", "pau de vallecas", "valdebernardo sur"] },
+    { "nombre": "Valdecarros", "alias": ["valdecarros"] },
+    { "nombre": "Los Berrocales", "alias": ["berrocales"] },
+    { "nombre": "Los Cerros", "alias": ["los cerros", "cerros"] },
+    { "nombre": "El Cañaveral", "alias": ["cañaveral", "canaveral"] },
+    { "nombre": "Los Ahijones", "alias": ["ahijones"] }
+  ],
+  "metrosMinimos": 80,
+  "habitacionesMinimas": 2,
+  "habitacionesPreferidas": 3,
+  "piscinaObligatoria": true,
+  "precioMaximo": null,
+  "notasParaLaIA": "Busco piso para comprar y vivir. Valoro positivamente: 3 habitaciones, terraza, garaje, trastero, ascensor, buena orientación, cerca de Metro/Cercanías, urbanización con zonas comunes. Penaliza: bajos interiores, nuda propiedad, okupado, subastas, cesión de remate, alquiler con opción a compra, 'solo inversores'."
+}

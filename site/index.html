@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Vigilante de pisos</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Vigilante de pisos</h1>
+      <p class="sub" id="sub">Cargando…</p>
+      <div class="stats" id="stats"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-tab="cumplen" aria-selected="true">Cumplen <span class="n"></span></button>
+      <button role="tab" data-tab="bajadas">Bajadas <span class="n"></span></button>
+      <button role="tab" data-tab="todos">Todos <span class="n"></span></button>
+      <button role="tab" data-tab="descartados">Descartados <span class="n"></span></button>
+    </nav>
+
+    <div class="filters">
+      <label>Zona
+        <select id="f-zone"><option value="">Todas</option></select>
+      </label>
+      <label>Nota mínima
+        <select id="f-score">
+          <option value="0">Cualquiera</option>
+          <option value="5">5+</option>
+          <option value="7">7+</option>
+          <option value="8">8+</option>
+        </select>
+      </label>
+      <label>Ordenar
+        <select id="f-sort">
+          <option value="score">Mejor nota</option>
+          <option value="recent">Más recientes</option>
+          <option value="price">Precio</option>
+          <option value="eurm2">€/m²</option>
+          <option value="drop">Mayor bajada</option>
+        </select>
+      </label>
+    </div>
+
+    <section id="list" class="list" aria-live="polite"></section>
+  </main>
+
+  <template id="card">
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h2 class="title"><a target="_blank" rel="noopener noreferrer"></a></h2>
+          <p class="meta"></p>
+        </div>
+        <div class="score" title="Nota de la IA"></div>
+      </div>
+      <div class="price-row">
+        <span class="price"></span>
+        <span class="eurm2"></span>
+        <span class="drop"></span>
+      </div>
+      <ul class="facts"></ul>
+      <p class="summary"></p>
+      <div class="pc">
+        <ul class="pros"></ul>
+        <ul class="cons"></ul>
+      </div>
+      <div class="chart"></div>
+      <p class="foot"></p>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

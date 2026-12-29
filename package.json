@@ -1,0 +1,39 @@
+{
+  "name": "vigilante-pisos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vigila las alertas de portales inmobiliarios por email, las puntúa con Claude y publica una web con historial de precios.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "ingest": "tsx src/ingest.ts",
+    "ingest:file": "tsx src/ingest.ts --file",
+    "demo": "node -e \"require('fs').rmSync('demo-data',{recursive:true,force:true})\" && cross-env DATA_DIR=demo-data tsx src/ingest.ts --demo && cross-env DATA_DIR=demo-data tsx src/buildSite.ts && tsx src/dev/serve.ts",
+    "build:site": "tsx src/buildSite.ts",
+    "site": "tsx src/buildSite.ts && tsx src/dev/serve.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "dotenv": "^18.0.10",
+    "html-to-text": "^10.0.1",
+    "imapflow": "^2.15.3",
+    "mailparser": "^3.15.17",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/html-to-text": "^9.0.4",
+    "@types/mailparser": "^3.9.0",
+    "@types/node": "^26.6.12",
+    "cross-env": "^10.1.0",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
