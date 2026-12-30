@@ -1,4 +1,847 @@
 {
-  "updatedAt": "2026-12-30T00:53:27.596Z",
-  "listings": {}
+  "updatedAt": "2026-12-30T15:22:31.586Z",
+  "listings": {
+    "idealista:113321957": {
+      "key": "idealista:113321957",
+      "portal": "idealista",
+      "portalId": "113321957",
+      "url": "https://www.idealista.com/inmueble/113321957/",
+      "title": "Piso en Cerro del Campo, 31, El Cañaveral, Madrid",
+      "zone": "El Cañaveral",
+      "rawZone": "El Cañaveral",
+      "address": null,
+      "price": 445000,
+      "m2": 69,
+      "rooms": 3,
+      "baths": null,
+      "floor": "2ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": true,
+      "newBuild": null,
+      "summary": null,
+      "score": 5,
+      "pros": [
+        "3 habitaciones",
+        "Garaje"
+      ],
+      "cons": [
+        "Solo 69 m²"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Menos de 80 m²"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 445000
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "idealista:112972128": {
+      "key": "idealista:112972128",
+      "portal": "idealista",
+      "portalId": "112972128",
+      "url": "https://www.idealista.com/inmueble/112972128/",
+      "title": "Piso en Calle Arroyo del Cañaveral, 66, El Cañaveral, Madrid",
+      "zone": "El Cañaveral",
+      "rawZone": "El Cañaveral",
+      "address": null,
+      "price": 243000,
+      "m2": 34,
+      "rooms": 1,
+      "baths": null,
+      "floor": "2ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": true,
+      "newBuild": null,
+      "summary": null,
+      "score": 1,
+      "pros": [
+        "Garaje"
+      ],
+      "cons": [
+        "Solo 34 m²",
+        "Solo 1 habitación"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Menos de 80 m²",
+        "Menos de 2 habitaciones"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 243000
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "idealista:110895106": {
+      "key": "idealista:110895106",
+      "portal": "idealista",
+      "portalId": "110895106",
+      "url": "https://www.idealista.com/inmueble/110895106/",
+      "title": "Piso en Calle de Enrique Urquijo, 210, El Cañaveral, Madrid",
+      "zone": "El Cañaveral",
+      "rawZone": "El Cañaveral",
+      "address": null,
+      "price": 433000,
+      "m2": 117,
+      "rooms": 3,
+      "baths": null,
+      "floor": "2ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": true,
+      "newBuild": true,
+      "summary": null,
+      "score": 9,
+      "pros": [
+        "117 m²",
+        "3 habitaciones",
+        "Garaje"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 433000
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:6302117654_109700": {
+      "key": "pisoscom:6302117654_109700",
+      "portal": "pisoscom",
+      "portalId": "6302117654_109700",
+      "url": "https://www.pisos.com/comprar/piso-6302117654_109700/",
+      "title": "Residencial Lua",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 392900,
+      "m2": 94,
+      "rooms": 2,
+      "baths": 2,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 7,
+      "pros": [],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 392900
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70000714984_991481": {
+      "key": "pisoscom:70000714984_991481",
+      "portal": "pisoscom",
+      "portalId": "70000714984_991481",
+      "url": "https://www.pisos.com/comprar/piso-70000714984_991481/",
+      "title": "Anuncio",
+      "zone": null,
+      "rawZone": null,
+      "address": null,
+      "price": 399900,
+      "m2": 94,
+      "rooms": 2,
+      "baths": 2,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 6,
+      "pros": [],
+      "cons": [
+        "Fuera de tus zonas"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Fuera de tus zonas"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 399900
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70020102481_991481": {
+      "key": "pisoscom:70020102481_991481",
+      "portal": "pisoscom",
+      "portalId": "70020102481_991481",
+      "url": "https://www.pisos.com/comprar/piso-70020102481_991481/",
+      "title": "Anuncio",
+      "zone": null,
+      "rawZone": null,
+      "address": null,
+      "price": 409900,
+      "m2": 106,
+      "rooms": 2,
+      "baths": 2,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 6,
+      "pros": [
+        "106 m²"
+      ],
+      "cons": [
+        "Fuera de tus zonas"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Fuera de tus zonas"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 409900
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70051623397_991481": {
+      "key": "pisoscom:70051623397_991481",
+      "portal": "pisoscom",
+      "portalId": "70051623397_991481",
+      "url": "https://www.pisos.com/comprar/piso-70051623397_991481/",
+      "title": "Residencial Lyra",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 480900,
+      "m2": 115,
+      "rooms": 3,
+      "baths": 2,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 9,
+      "pros": [
+        "115 m²",
+        "3 habitaciones"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 480900
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:6764356063_109700": {
+      "key": "pisoscom:6764356063_109700",
+      "portal": "pisoscom",
+      "portalId": "6764356063_109700",
+      "url": "https://www.pisos.com/comprar/piso-6764356063_109700/",
+      "title": "Anuncio",
+      "zone": null,
+      "rawZone": null,
+      "address": null,
+      "price": 488900,
+      "m2": 116,
+      "rooms": 3,
+      "baths": 2,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 8,
+      "pros": [
+        "116 m²",
+        "3 habitaciones"
+      ],
+      "cons": [
+        "Fuera de tus zonas"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Fuera de tus zonas"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 488900
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70039931734_991481": {
+      "key": "pisoscom:70039931734_991481",
+      "portal": "pisoscom",
+      "portalId": "70039931734_991481",
+      "url": "https://www.pisos.com/comprar/piso-70039931734_991481/",
+      "title": "Anuncio",
+      "zone": null,
+      "rawZone": null,
+      "address": null,
+      "price": 494900,
+      "m2": 124,
+      "rooms": 3,
+      "baths": 2,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 8,
+      "pros": [
+        "124 m²",
+        "3 habitaciones"
+      ],
+      "cons": [
+        "Fuera de tus zonas"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Fuera de tus zonas"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 494900
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:6782180807_109700": {
+      "key": "pisoscom:6782180807_109700",
+      "portal": "pisoscom",
+      "portalId": "6782180807_109700",
+      "url": "https://www.pisos.com/comprar/piso-6782180807_109700/",
+      "title": "Ver más promociones",
+      "zone": null,
+      "rawZone": null,
+      "address": null,
+      "price": null,
+      "m2": null,
+      "rooms": null,
+      "baths": null,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": true,
+      "summary": null,
+      "score": 5,
+      "pros": [],
+      "cons": [
+        "Fuera de tus zonas"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Fuera de tus zonas"
+      ],
+      "missing": [
+        "m²",
+        "habitaciones",
+        "piscina"
+      ],
+      "priceHistory": [],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70035699809_991481": {
+      "key": "pisoscom:70035699809_991481",
+      "portal": "pisoscom",
+      "portalId": "70035699809_991481",
+      "url": "https://www.pisos.com/comprar/piso-70035699809_991481/",
+      "title": "Ático en calle Provisio...",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 497900,
+      "m2": 120,
+      "rooms": 3,
+      "baths": 2,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 9,
+      "pros": [
+        "120 m²",
+        "3 habitaciones"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 497900
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70080937285_991481": {
+      "key": "pisoscom:70080937285_991481",
+      "portal": "pisoscom",
+      "portalId": "70080937285_991481",
+      "url": "https://www.pisos.com/comprar/piso-70080937285_991481/",
+      "title": "Ático en calle Carreter...",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 550900,
+      "m2": 175,
+      "rooms": 2,
+      "baths": 2,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 7,
+      "pros": [
+        "175 m²"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 550900
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70083798845_991481": {
+      "key": "pisoscom:70083798845_991481",
+      "portal": "pisoscom",
+      "portalId": "70083798845_991481",
+      "url": "https://www.pisos.com/comprar/piso-70083798845_991481/",
+      "title": "Ático en calle Provisio...",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 638900,
+      "m2": 151,
+      "rooms": 4,
+      "baths": 2,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": true,
+      "summary": null,
+      "score": 9,
+      "pros": [
+        "151 m²",
+        "4 habitaciones"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 715000
+        },
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 638900
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": "2026-12-30T15:22:31.586Z",
+      "duplicateOf": null
+    },
+    "pisoscom:70068377261_108900": {
+      "key": "pisoscom:70068377261_108900",
+      "portal": "pisoscom",
+      "portalId": "70068377261_108900",
+      "url": "https://www.pisos.com/comprar/piso-70068377261_108900/",
+      "title": "Piso en Ensanche de Vallecas-Valdecarros",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 293500,
+      "m2": 55,
+      "rooms": 1,
+      "baths": 1,
+      "floor": "5ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 0,
+      "pros": [],
+      "cons": [
+        "Solo 55 m²",
+        "Solo 1 habitación"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Menos de 80 m²",
+        "Menos de 2 habitaciones"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 293500
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70051750379_100500": {
+      "key": "pisoscom:70051750379_100500",
+      "portal": "pisoscom",
+      "portalId": "70051750379_100500",
+      "url": "https://www.pisos.com/comprar/piso-70051750379_100500/",
+      "title": "Piso en Ensanche de Vallecas-Valdecarros",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 235000,
+      "m2": 61,
+      "rooms": 1,
+      "baths": 1,
+      "floor": "4ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 0,
+      "pros": [],
+      "cons": [
+        "Solo 61 m²",
+        "Solo 1 habitación"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Menos de 80 m²",
+        "Menos de 2 habitaciones"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 235000
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70078423986_512619": {
+      "key": "pisoscom:70078423986_512619",
+      "portal": "pisoscom",
+      "portalId": "70078423986_512619",
+      "url": "https://www.pisos.com/comprar/piso-70078423986_512619/",
+      "title": "Dúplex en Calle de Peña Cavero",
+      "zone": null,
+      "rawZone": null,
+      "address": null,
+      "price": 208000,
+      "m2": 62,
+      "rooms": 1,
+      "baths": 1,
+      "floor": "Bajo",
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 0,
+      "pros": [],
+      "cons": [
+        "Fuera de tus zonas",
+        "Solo 62 m²",
+        "Solo 1 habitación"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Fuera de tus zonas",
+        "Menos de 80 m²",
+        "Menos de 2 habitaciones"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 208000
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70051443356_100500": {
+      "key": "pisoscom:70051443356_100500",
+      "portal": "pisoscom",
+      "portalId": "70051443356_100500",
+      "url": "https://www.pisos.com/comprar/piso-70051443356_100500/",
+      "title": "Piso en Calle de la Sierra de Palomeras, 21",
+      "zone": null,
+      "rawZone": null,
+      "address": null,
+      "price": 200000,
+      "m2": 63,
+      "rooms": 1,
+      "baths": 1,
+      "floor": "Bajo",
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 0,
+      "pros": [],
+      "cons": [
+        "Fuera de tus zonas",
+        "Solo 63 m²",
+        "Solo 1 habitación"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Fuera de tus zonas",
+        "Menos de 80 m²",
+        "Menos de 2 habitaciones"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 200000
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70050760008_100500": {
+      "key": "pisoscom:70050760008_100500",
+      "portal": "pisoscom",
+      "portalId": "70050760008_100500",
+      "url": "https://www.pisos.com/comprar/piso-70050760008_100500/",
+      "title": "Piso en Calle de Fuentidueña, 9",
+      "zone": null,
+      "rawZone": null,
+      "address": null,
+      "price": 258000,
+      "m2": 77,
+      "rooms": 1,
+      "baths": 1,
+      "floor": "Bajo",
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 0,
+      "pros": [],
+      "cons": [
+        "Fuera de tus zonas",
+        "Solo 77 m²",
+        "Solo 1 habitación"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Fuera de tus zonas",
+        "Menos de 80 m²",
+        "Menos de 2 habitaciones"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 258000
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:68356718506_101800": {
+      "key": "pisoscom:68356718506_101800",
+      "portal": "pisoscom",
+      "portalId": "68356718506_101800",
+      "url": "https://www.pisos.com/comprar/piso-68356718506_101800/",
+      "title": "Piso en Ensanche de Valleca...",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 315000,
+      "m2": 77,
+      "rooms": 2,
+      "baths": 1,
+      "floor": "3ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": true,
+      "newBuild": true,
+      "summary": null,
+      "score": 4,
+      "pros": [
+        "Garaje"
+      ],
+      "cons": [
+        "Solo 77 m²"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Menos de 80 m²"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-30T15:22:31.586Z",
+          "price": 315000
+        }
+      ],
+      "firstSeen": "2026-12-30T15:22:31.586Z",
+      "lastSeen": "2026-12-30T15:22:31.586Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    }
+  }
 }
