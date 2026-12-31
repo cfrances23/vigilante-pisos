@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:33:29.269Z",
+  "updatedAt": "2026-12-31T15:32:22.202Z",
   "listings": {
     "idealista:113321957": {
       "key": "idealista:113321957",
@@ -1056,6 +1056,173 @@
       ],
       "firstSeen": "2026-12-31T00:33:29.269Z",
       "lastSeen": "2026-12-31T00:33:29.269Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70004940152_991481": {
+      "key": "pisoscom:70004940152_991481",
+      "portal": "pisoscom",
+      "portalId": "70004940152_991481",
+      "url": "https://www.pisos.com/comprar/piso-70004940152_991481/",
+      "title": "Piso en calle Carretera, 27",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 474900,
+      "m2": 111,
+      "rooms": 3,
+      "baths": 2,
+      "floor": "2ª planta",
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": true,
+      "summary": null,
+      "score": 9,
+      "pros": [
+        "111 m²",
+        "3 habitaciones"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-31T15:32:22.202Z",
+          "price": 474900
+        }
+      ],
+      "firstSeen": "2026-12-31T15:32:22.202Z",
+      "lastSeen": "2026-12-31T15:32:22.202Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:6847156207_109700": {
+      "key": "pisoscom:6847156207_109700",
+      "portal": "pisoscom",
+      "portalId": "6847156207_109700",
+      "url": "https://www.pisos.com/comprar/piso-6847156207_109700/",
+      "title": "Ático en calle Provisional, S/N",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 599900,
+      "m2": 133,
+      "rooms": 3,
+      "baths": 2,
+      "floor": "7ª planta",
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": true,
+      "summary": null,
+      "score": 9,
+      "pros": [
+        "133 m²",
+        "3 habitaciones"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-31T15:32:22.202Z",
+          "price": 599900
+        }
+      ],
+      "firstSeen": "2026-12-31T15:32:22.202Z",
+      "lastSeen": "2026-12-31T15:32:22.202Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:70026821081_991481": {
+      "key": "pisoscom:70026821081_991481",
+      "portal": "pisoscom",
+      "portalId": "70026821081_991481",
+      "url": "https://www.pisos.com/comprar/piso-70026821081_991481/",
+      "title": "Piso en calle Provisional, S/N",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 639900,
+      "m2": 216,
+      "rooms": 3,
+      "baths": 2,
+      "floor": "6ª planta",
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": true,
+      "summary": null,
+      "score": 9,
+      "pros": [
+        "216 m²",
+        "3 habitaciones"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-31T15:32:22.202Z",
+          "price": 639900
+        }
+      ],
+      "firstSeen": "2026-12-31T15:32:22.202Z",
+      "lastSeen": "2026-12-31T15:32:22.202Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "pisoscom:68427901028_100500": {
+      "key": "pisoscom:68427901028_100500",
+      "portal": "pisoscom",
+      "portalId": "68427901028_100500",
+      "url": "https://www.pisos.com/comprar/piso-68427901028_100500/",
+      "title": "Piso en Avenida de la Gran...",
+      "zone": "Ensanche de Vallecas",
+      "rawZone": "Ensanche de Vallecas",
+      "address": null,
+      "price": 399500,
+      "m2": 87,
+      "rooms": 2,
+      "baths": 2,
+      "floor": "1ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": true,
+      "newBuild": true,
+      "summary": null,
+      "score": 7,
+      "pros": [
+        "Garaje"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2026-12-31T15:32:22.202Z",
+          "price": 399500
+        }
+      ],
+      "firstSeen": "2026-12-31T15:32:22.202Z",
+      "lastSeen": "2026-12-31T15:32:22.202Z",
       "lastPriceDrop": null,
       "duplicateOf": null
     }
