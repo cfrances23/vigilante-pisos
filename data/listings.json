@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:57:21.193Z",
+  "updatedAt": "2027-01-02T00:50:46.791Z",
   "listings": {
     "idealista:113321957": {
       "key": "idealista:113321957",
@@ -1652,6 +1652,297 @@
       ],
       "firstSeen": "2027-01-01T15:57:21.193Z",
       "lastSeen": "2027-01-01T15:57:21.193Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "fotocasa:191582841": {
+      "key": "fotocasa:191582841",
+      "portal": "fotocasa",
+      "portalId": "191582841",
+      "url": "https://www.fotocasa.es/es/comprar/vivienda/madrid-capital/191582841/d",
+      "title": "piso · Polígono UZP los Cerros, , Vicálvaro S/N, Madrid",
+      "zone": "Los Cerros",
+      "rawZone": "Los Cerros",
+      "address": null,
+      "price": 378000,
+      "m2": 104,
+      "rooms": 2,
+      "baths": 2,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 7,
+      "pros": [
+        "104 m²"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2027-01-02T00:50:46.791Z",
+          "price": 378000
+        }
+      ],
+      "firstSeen": "2027-01-02T00:50:46.791Z",
+      "lastSeen": "2027-01-02T00:50:46.791Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "fotocasa:191582832": {
+      "key": "fotocasa:191582832",
+      "portal": "fotocasa",
+      "portalId": "191582832",
+      "url": "https://www.fotocasa.es/es/comprar/vivienda/madrid-capital/191582832/d",
+      "title": "piso · Polígono UZP los Cerros, , Vicálvaro S/N, Madrid",
+      "zone": "Los Cerros",
+      "rawZone": "Los Cerros",
+      "address": null,
+      "price": 370000,
+      "m2": 101,
+      "rooms": 2,
+      "baths": 2,
+      "floor": null,
+      "hasPool": null,
+      "hasLift": null,
+      "hasParking": null,
+      "newBuild": null,
+      "summary": null,
+      "score": 7,
+      "pros": [
+        "101 m²"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2027-01-02T00:50:46.791Z",
+          "price": 370000
+        }
+      ],
+      "firstSeen": "2027-01-02T00:50:46.791Z",
+      "lastSeen": "2027-01-02T00:50:46.791Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "idealista:112646311": {
+      "key": "idealista:112646311",
+      "portal": "idealista",
+      "portalId": "112646311",
+      "url": "https://www.idealista.com/inmueble/112646311/",
+      "title": "Piso en Calle Poligono Uzp0202 los Cerros - parcela, 16, Los Cerros, M...",
+      "zone": "Los Cerros",
+      "rawZone": "Los Cerros",
+      "address": null,
+      "price": 356600,
+      "m2": 77,
+      "rooms": 2,
+      "baths": null,
+      "floor": "5ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": true,
+      "newBuild": null,
+      "summary": null,
+      "score": 4,
+      "pros": [
+        "Garaje"
+      ],
+      "cons": [
+        "Solo 77 m²"
+      ],
+      "flags": [],
+      "meetsCriteria": false,
+      "failed": [
+        "Menos de 80 m²"
+      ],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2027-01-02T00:50:46.791Z",
+          "price": 356600
+        }
+      ],
+      "firstSeen": "2027-01-02T00:50:46.791Z",
+      "lastSeen": "2027-01-02T00:50:46.791Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "idealista:112368861": {
+      "key": "idealista:112368861",
+      "portal": "idealista",
+      "portalId": "112368861",
+      "url": "https://www.idealista.com/inmueble/112368861/",
+      "title": "Piso en Calle Poligono Uzp0202 los Cerros, parcela 16 s/n, Los Cerros,...",
+      "zone": "Los Cerros",
+      "rawZone": "Los Cerros",
+      "address": null,
+      "price": 376600,
+      "m2": 88,
+      "rooms": 2,
+      "baths": null,
+      "floor": "1ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": true,
+      "newBuild": null,
+      "summary": null,
+      "score": 7,
+      "pros": [
+        "Garaje"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2027-01-02T00:50:46.791Z",
+          "price": 376600
+        }
+      ],
+      "firstSeen": "2027-01-02T00:50:46.791Z",
+      "lastSeen": "2027-01-02T00:50:46.791Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "idealista:110595011": {
+      "key": "idealista:110595011",
+      "portal": "idealista",
+      "portalId": "110595011",
+      "url": "https://www.idealista.com/inmueble/110595011/",
+      "title": "Piso en De los Cerros s/n, Los Cerros, Madrid",
+      "zone": "Los Cerros",
+      "rawZone": "Los Cerros",
+      "address": null,
+      "price": 251409,
+      "m2": 88,
+      "rooms": 2,
+      "baths": null,
+      "floor": "1ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": true,
+      "newBuild": null,
+      "summary": null,
+      "score": 7,
+      "pros": [
+        "Garaje"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2027-01-02T00:50:46.791Z",
+          "price": 251409
+        }
+      ],
+      "firstSeen": "2027-01-02T00:50:46.791Z",
+      "lastSeen": "2027-01-02T00:50:46.791Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "idealista:112368857": {
+      "key": "idealista:112368857",
+      "portal": "idealista",
+      "portalId": "112368857",
+      "url": "https://www.idealista.com/inmueble/112368857/",
+      "title": "Piso en Calle Poligono Uzp0202 los Cerros, parcela 16 s/n, Los Cerros,...",
+      "zone": "Los Cerros",
+      "rawZone": "Los Cerros",
+      "address": null,
+      "price": 354700,
+      "m2": 87,
+      "rooms": 2,
+      "baths": null,
+      "floor": "3ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": true,
+      "newBuild": null,
+      "summary": null,
+      "score": 7,
+      "pros": [
+        "Garaje"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2027-01-02T00:50:46.791Z",
+          "price": 354700
+        }
+      ],
+      "firstSeen": "2027-01-02T00:50:46.791Z",
+      "lastSeen": "2027-01-02T00:50:46.791Z",
+      "lastPriceDrop": null,
+      "duplicateOf": null
+    },
+    "idealista:112042168": {
+      "key": "idealista:112042168",
+      "portal": "idealista",
+      "portalId": "112042168",
+      "url": "https://www.idealista.com/inmueble/112042168/",
+      "title": "Piso en Polígono Uzp0202 los Cerros, parcela Vl-16a3 s/n, Los Cerros, ...",
+      "zone": "Los Cerros",
+      "rawZone": "Los Cerros",
+      "address": null,
+      "price": 344400,
+      "m2": 81,
+      "rooms": 2,
+      "baths": null,
+      "floor": "1ª planta",
+      "hasPool": null,
+      "hasLift": true,
+      "hasParking": true,
+      "newBuild": true,
+      "summary": null,
+      "score": 7,
+      "pros": [
+        "Garaje"
+      ],
+      "cons": [],
+      "flags": [],
+      "meetsCriteria": true,
+      "failed": [],
+      "missing": [
+        "piscina"
+      ],
+      "priceHistory": [
+        {
+          "date": "2027-01-02T00:50:46.791Z",
+          "price": 344400
+        }
+      ],
+      "firstSeen": "2027-01-02T00:50:46.791Z",
+      "lastSeen": "2027-01-02T00:50:46.791Z",
       "lastPriceDrop": null,
       "duplicateOf": null
     }
